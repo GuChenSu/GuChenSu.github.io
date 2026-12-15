@@ -41,6 +41,6 @@ github.io/
     │   └── assets/            # 该游戏专属资源
     │       └── apple.png
     └── 2048/
-        ├── index.html
-        └── game.js
+        └── index.html
+
 ```
