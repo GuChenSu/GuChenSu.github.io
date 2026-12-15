@@ -31,6 +31,7 @@ github.io/
 │   └── color-picker/
 │       ├── index.html
 │       └── app.js
+├── blog/                     # “博客”模块
 └── games/                     # “小游戏”模块
     ├── index.html             # 游戏列表页
     ├── snake/
