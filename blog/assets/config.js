@@ -19,7 +19,7 @@ window.SITE = {
   "site": {
     "title": "Blog"
   },
-  "indexGistId": "344f6cd9169a0669adf4d46f375fc3bc",
+  "indexGistId": "b57931a41444ed6da98a052ac1c61e11",
   "kdf": {
     "name": "PBKDF2-SHA256",
     "iterations": 600000,
